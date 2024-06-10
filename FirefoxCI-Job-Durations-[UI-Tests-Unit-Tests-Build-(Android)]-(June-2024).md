@@ -1,0 +1,1 @@
+![Durations](https://github.com/AaronMT/fx-ci-task-durations-py/blob/main/output/images/durations.png)
