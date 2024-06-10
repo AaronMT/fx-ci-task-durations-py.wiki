@@ -1,1 +1,2 @@
-![Durations](https://github.com/AaronMT/fx-ci-task-durations-py/blob/main/output/images/durations.png)
+![Durations - Fenix](https://github.com/AaronMT/fx-ci-task-durations-py/blob/main/output/images/durations-fenix.png)
+![Durations - Focus](https://github.com/AaronMT/fx-ci-task-durations-py/blob/main/output/images/durations-focus.png)
